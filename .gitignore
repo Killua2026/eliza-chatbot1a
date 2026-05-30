@@ -1,0 +1,89 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+pip-wheel-metadata/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# Pyproject & lock files (local/runtime)
+# keep pyproject.toml but ignore local lock files
+uv.lock
+
+# Pytest
+.pytest_cache/
+htmlcov/
+
+# Coverage
+.coverage
+.coverage.*
+.cache
+coverage.xml
+
+# Mypy
+.mypy_cache/
+
+# Pyre
+.pyre/
+
+# Flask stuff: instance folder
+instance/
+.webassets-cache
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# Local environment variables
+.env
+.env.*
+.env.local
+
+# pyenv
+.python-version
+
+# Temporary files
+*.tmp
+*.bak
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Wheel build cache
+pip-wheel-metadata/
+
+# Ignore VS Code workspace storage (user-specific)
+.vscode/
